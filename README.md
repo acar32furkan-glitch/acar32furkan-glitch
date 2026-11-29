@@ -2,8 +2,8 @@
 
 # Furkan Acar
 
-**Girişimci · sistem ve marka** — İşletmelerin sistemini ve markasını kurarım: tek kaynaktan çok kanal, otomasyon, marka.  
-**Entrepreneur · systems and brand** — I build the systems and brands of businesses: many channels from one source, automation, brand.
+**Full-stack geliştirici · Girişimci** — İşletmelerin sistemini ve markasını kurarım: tek kaynaktan çok kanal, otomasyon, marka.  
+**Full-stack developer · Entrepreneur** — I build the systems and brands of businesses: many channels from one source, automation, brand.
 
 **[furkanacar.dev](https://furkanacar.dev/)** · [English](https://furkanacar.dev/en/) · [LinkedIn](https://www.linkedin.com/in/furkan-acar-dev/)
 
@@ -67,7 +67,7 @@ GitHub Actions · MCP · SQL/Supabase · Vercel
 
 ## English
 
-Entrepreneur · systems and brand, based in Türkiye (open to remote). I see the structure behind a business, build the
+Full-stack developer and entrepreneur, based in Türkiye (open to remote). I see the structure behind a business, build the
 system and grow the brand: many channels from one source, order and operations panels, automation. This account holds
 the open-source side of that work: tested tooling for Turkish e-commerce. Everything below is MIT-licensed with CI.
 Full portfolio, each project labeled live, prototype or plan: [furkanacar.dev/en](https://furkanacar.dev/en/).
