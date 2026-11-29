@@ -2,26 +2,22 @@
 
 # Furkan Acar
 
-**Full-stack geliştirici · e-ticaret otomasyonu ve AI araçları** — Isparta, Türkiye · uzaktan çalışmaya açık  
-**Full-stack developer · e-commerce automation & AI tooling** — Isparta, Türkiye · open to remote
+**Girişimci · sistem ve marka** — İşletmelerin sistemini ve markasını kurarım: tek kaynaktan çok kanal, otomasyon, marka.  
+**Entrepreneur · systems and brand** — I build the systems and brands of businesses: many channels from one source, automation, brand.
 
-
-**[Web CV](https://acar32furkan-glitch.github.io/cv/)** · [Özet görünüm](https://acar32furkan-glitch.github.io/cv/#r=1) · [LinkedIn](https://www.linkedin.com/in/furkan-acar-dev/)
+**[furkanacar.dev](https://furkanacar.dev/)** · [English](https://furkanacar.dev/en/) · [LinkedIn](https://www.linkedin.com/in/furkan-acar-dev/)
 
 </div>
 
-Küçük işletmeler için canlı sistemler kuruyorum (Shopify ve pazaryeri entegrasyonları, restoran operasyon paneli,
-kurumsal siteler) ve Türkiye'de e-ticaret operasyonunu ile çeviri kalitesini **ölçen, kanıtlayan ve
-otomatikleştiren** açık kaynak araçlar yayınlıyorum: pazaryeri verisini açan araçlar, deterministik kalite
-kapıları ve kanıt göstermeyen çıktı üretmeyen çıkarım araçları.
+Bir işin arkasındaki yapıyı görürüm, sistemi kurarım, markayı büyütürüm. Bu hesapta o işin açık kaynak tarafı var:
+pazaryeri satıcıları için salt-okunur araçlar, deterministik kalite kapıları ve kanıtı gösterilemeyen çıktıyı üretmeyen
+çıkarım araçları. Kodun çoğunu yapay zekâ asistanları yazar; karar, spesifikasyon ve denetim bende.
 
 ## Şu an
 
-- **Arıyorum:** Shopify ve pazaryeri entegrasyonu (Trendyol, n11, Hepsiburada, Amazon.com.tr) işlerinde uzaktan veya hibrit
-  pozisyonlar ve seçilmiş freelance projeler.
-- **Üzerinde çalışıyorum:** açık kaynak araçlarımın bakımı (MCP sunucuları, kalite kapıları) ve küçük işletmeler için canlı
-  sistemler.
-- **Currently:** open to remote or hybrid roles and selected freelance work in e-commerce integration; contact below.
+- **Kuruyorum:** yerel işletmeler için sistem ve marka: tek kaynaktan çok kanal, sipariş ve operasyon panelleri, otomasyon.
+- **Arıyorum:** sistemini ve markasını kurmak isteyen işletmeler; uygun işte ortak olabileceğim girişimciler ve yatırımcılar.
+- **Now:** building systems and brands for local businesses; open to partnerships with founders and investors.
 
 ## Öne çıkan projeler
 
@@ -71,9 +67,10 @@ GitHub Actions · MCP · SQL/Supabase · Vercel
 
 ## English
 
-Full-stack developer in Isparta, Türkiye (open to remote). I build and run small-business software — Shopify and
-marketplace integrations (Trendyol, n11, Hepsiburada, Amazon.com.tr), a restaurant operations panel, client
-websites — and publish tested open-source tooling for Turkish e-commerce. Everything below is MIT-licensed with CI.
+Entrepreneur · systems and brand, based in Türkiye (open to remote). I see the structure behind a business, build the
+system and grow the brand: many channels from one source, order and operations panels, automation. This account holds
+the open-source side of that work: tested tooling for Turkish e-commerce. Everything below is MIT-licensed with CI.
+Full portfolio, each project labeled live, prototype or plan: [furkanacar.dev/en](https://furkanacar.dev/en/).
 
 - **[pazaryeri-denetci-mcp](https://github.com/acar32furkan-glitch/pazaryeri-denetci-mcp)** — audits a product catalogue against 17 deterministic rules and exposes it to AI assistants read-only via MCP · 286 tests · [live demo](https://pazaryeri-denetci-demo.vercel.app)
 - **[trendyol-mcp](https://github.com/acar32furkan-glitch/trendyol-mcp)** — read-only MCP server that turns a seller's orders, returns, stock and reviews into a daily Turkish action report · 104 tests
