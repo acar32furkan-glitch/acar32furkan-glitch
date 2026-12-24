@@ -2,16 +2,16 @@
 
 # Furkan Acar
 
-**Full-stack geliştirici · Girişimci** — İşletmelerin sistemini ve markasını kurarım: tek kaynaktan çok kanal, otomasyon, marka.  
-**Full-stack developer · Entrepreneur** — I build the systems and brands of businesses: many channels from one source, automation, brand.
+**Full-stack geliştirici · Girişime açık** · Sipariş panelleri, mağazalar ve entegrasyonlar  
+**Full-stack developer · Open to ventures** · Order panels, stores and integrations
 
 **[furkanacar.dev](https://furkanacar.dev/)** · [English](https://furkanacar.dev/en/) · [LinkedIn](https://www.linkedin.com/in/furkan-acar-dev/)
 
 </div>
 
-Bir işin arkasındaki yapıyı görürüm, sistemi kurarım, markayı büyütürüm. Bu hesapta o işin açık kaynak tarafı var:
-pazaryeri satıcıları için salt-okunur araçlar, deterministik kalite kapıları ve kanıtı gösterilemeyen çıktıyı üretmeyen
-çıkarım araçları. Kodun çoğunu yapay zekâ asistanları yazar; karar, spesifikasyon ve denetim bende.
+İşletmeler için sipariş panelleri, mağazalar ve entegrasyonlar geliştiriyorum. Burada açık kaynak olanlar var: ürün
+kataloğunu, stok ve fiyat farkını, çeviriyi ve sözleşme metnini kurallara göre denetleyen beş araç. Pazaryerine
+bağlananlar yalnız okur. Her aracın testleri ve karar notları kendi deposunda.
 
 ## Şu an
 
@@ -45,7 +45,7 @@ Python projeleri: ruff · `mypy --strict` · pytest (3.12 + 3.13) · TS/Node pro
 | [enorpa-eclectic-web](https://github.com/acar32furkan-glitch/enorpa-eclectic-web) | Bir kazan üreticisinin WordPress sitesini, talep edilmeden kendi girişimimle çok dilli (TR/EN/RU) bir siteye ve içerik paneline dönüştüren yeniden tasarım demosu (müşteri işi değil); 301 + JSON-LD · [canlı demo](https://enorpa-eclectic-web.vercel.app) |
 | [smart-second-brain-tr](https://github.com/acar32furkan-glitch/smart-second-brain-tr) | Smart Second Brain Obsidian eklentisinin Türkçe sürümü: arayüz yerelleştirmesi, en/tr i18n katmanı ve **ölçülebilir yerelleştirme kapısı** ([kurulabilir 2.3.1 sürümü](https://github.com/acar32furkan-glitch/smart-second-brain-tr/releases/tag/2.3.1)) — orijinal: [s2b-dev](https://github.com/s2b-dev/smart-second-brain), MIT |
 
-Kodu özel olan canlı işler: Shopify mağaza operasyonu ve pazaryeri entegrasyonları (n11, Amazon.com.tr, Hepsiburada),
+Kodu özel olan canlı işler: Shopify mağaza operasyonu ve pazaryeri entegrasyonları,
 bir restoran için PHP/MySQL operasyon paneli, kişiye özel ürün satan bir e-ticaret sitesi (Next.js + Supabase).
 
 ## Nasıl çalıştığım
@@ -67,10 +67,10 @@ GitHub Actions · MCP · SQL/Supabase · Vercel
 
 ## English
 
-Full-stack developer and entrepreneur, based in Türkiye (open to remote). I see the structure behind a business, build the
-system and grow the brand: many channels from one source, order and operations panels, automation. This account holds
-the open-source side of that work: tested tooling for Turkish e-commerce. Everything below is MIT-licensed with CI.
-Full portfolio, each project labeled live, prototype or plan: [furkanacar.dev/en](https://furkanacar.dev/en/).
+Full-stack developer based in Türkiye, open to remote work and to ventures. I develop order panels, stores and
+integrations for businesses. The open-source part is here: five tools that check product catalogues, stock and price gaps,
+translations and contract text against rules. The ones that connect to a marketplace only read. Each repository has its own
+tests and decision notes; everything below is MIT-licensed with CI. Portfolio: [furkanacar.dev/en](https://furkanacar.dev/en/).
 
 - **[pazaryeri-denetci-mcp](https://github.com/acar32furkan-glitch/pazaryeri-denetci-mcp)** — audits a product catalogue against 17 deterministic rules and exposes it to AI assistants read-only via MCP · 286 tests · [live demo](https://pazaryeri-denetci-demo.vercel.app)
 - **[trendyol-mcp](https://github.com/acar32furkan-glitch/trendyol-mcp)** — read-only MCP server that turns a seller's orders, returns, stock and reviews into a daily Turkish action report · 104 tests
